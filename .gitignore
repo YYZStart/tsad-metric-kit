@@ -1,0 +1,21 @@
+# Papers must never be committed
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tools
+.pytest_cache/
+.venv/
+.idea/
+.vscode/
+
+# Local release review and benchmark records
+/release_notes/
+/benchmarks/pate_i5_13500_20261127/
+/run_swat.sh
+/run_swat.cmd

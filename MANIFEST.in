@@ -1,0 +1,3 @@
+# Reference values used by the tests, so that the tests also run from the
+# source distribution (sdist).
+recursive-include tests/reference *.json *.py

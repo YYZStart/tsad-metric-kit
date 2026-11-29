@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tsad-metric-kit"
+version = "0.1.0"
+description = "Evaluation metrics and thresholding functions for time-series anomaly detection"
+readme = "README.md"
+license = "MIT"
+license-files = [
+    "LICENSE",
+    "tsad_metric_kit/_vendor/affiliation/LICENSE",
+    "tsad_metric_kit/_vendor/pate/LICENSE",
+]
+authors = [{ name = "YYZStart" }]
+requires-python = ">=3.11"
+# Lowest versions that were tested. joblib is imported by the vendored PATE code
+# (it is also a dependency of scikit-learn).
+dependencies = [
+    "numpy>=1.24",
+    "scikit-learn>=1.3",
+    "joblib",
+]
+keywords = ["anomaly detection", "time series", "evaluation", "metrics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/YYZStart/tsad-metric-kit"
+
+[tool.setuptools.packages.find]
+include = ["tsad_metric_kit*"]
+
+[tool.setuptools.package-data]
+"tsad_metric_kit._vendor" = ["README.md"]
+"tsad_metric_kit._vendor.affiliation" = ["LICENSE"]
+"tsad_metric_kit._vendor.pate" = ["LICENSE"]
